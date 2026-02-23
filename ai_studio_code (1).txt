@@ -1,0 +1,5 @@
+{
+  "name": "Clan DN Chat",
+  "description": "A modern, dark-themed chat app for Clan DN with Firebase and ImgBB integration.",
+  "requestFramePermissions": []
+}
